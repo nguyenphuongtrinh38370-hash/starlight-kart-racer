@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Kart Racer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud" class="hidden">
+    <div id="hud-left">
+      <div id="lap">LAP 1/3</div>
+      <div id="pos">4th / 4</div>
+    </div>
+    <div id="hud-center"><div id="clock">0:00.00</div><div id="best">BEST —</div></div>
+    <div id="hud-right">
+      <canvas id="minimap" width="180" height="102"></canvas>
+      <div id="speed">0 km/h</div>
+    </div>
+    <div id="itemslot"><span id="itemicon">—</span><span id="itemname">NO ITEM</span></div>
+    <div id="toast"></div>
+    <div id="countdown"></div>
+  </div>
+  <div id="menu" class="overlay">
+    <h1>STARLIGHT<br>KART RACER</h1>
+    <p class="tag">Four karts. Three laps. One finish line under the stars.</p>
+    <div class="racers">
+      <span class="chip" style="--c:#ff5252">YOU · RUBY</span>
+      <span class="chip" style="--c:#42a5f5">AZURE</span>
+      <span class="chip" style="--c:#66bb6a">JADE</span>
+      <span class="chip" style="--c:#ffb300">AMBER</span>
+    </div>
+    <button id="startBtn">START RACE</button>
+    <div class="controls">
+      <b>Drive</b> ↑ ↓ ← → or W A S D &nbsp;·&nbsp; <b>Use item</b> Space &nbsp;·&nbsp;
+      <b>Pause</b> P &nbsp;·&nbsp; <b>Mute</b> M &nbsp;·&nbsp; <b>Restart</b> R<br>
+      Grab the <span class="q">?</span> boxes for a Boost, a Star or a Slick. First across the line after 3 laps wins.
+    </div>
+  </div>
+  <div id="results" class="overlay hidden">
+    <h1 id="resTitle">YOU WIN!</h1>
+    <p id="resSub"></p>
+    <table id="resTable"></table>
+    <button id="againBtn">RACE AGAIN</button>
+    <p class="hint">Press R or Enter to race again</p>
+  </div>
+  <div id="paused" class="overlay hidden"><h1>PAUSED</h1><p>Press P to resume · R to restart</p></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
